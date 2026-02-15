@@ -1,7 +1,7 @@
 /* Impact Section */
 .impact__grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(4, 1fr);
     gap: 2rem;
     margin-top: 3rem;
 }
@@ -9,20 +9,82 @@
 .impact__card {
     background: rgba(255, 255, 255, 0.05);
     backdrop-filter: blur(10px);
-    padding: 2rem;
-    border-radius: var(--radius-lg);
+    padding: 2.5rem 2rem;
+    border-radius: var(--radius-xl);
     text-align: center;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all var(--transition-normal);
+    position: relative;
+    overflow: hidden;
+}
+
+.impact__card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 3px;
+    background: var(--primary-green);
+    border-radius: 0 0 4px 4px;
+    opacity: 0;
+    transition: all var(--transition-normal);
+}
+
+.impact__card:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(46, 125, 50, 0.3);
+    transform: translateY(-4px);
+}
+
+.impact__card:hover::before {
+    opacity: 1;
+    width: 60px;
+}
+
+.impact__icon {
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(46, 125, 50, 0.1);
+    border-radius: var(--radius-lg);
+    color: var(--primary-green);
+}
+
+.impact__icon svg {
+    width: 28px;
+    height: 28px;
 }
 
 .impact__value {
-    font-size: 2.5rem;
+    font-size: 2.75rem;
+    font-weight: 800;
     color: var(--primary-green);
-    margin: 1rem 0 0.5rem;
+    margin: 0.5rem 0;
+    letter-spacing: -0.02em;
 }
 
 .impact__label {
-    color: var(--text-secondary);
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+@media (max-width: 1024px) {
+    .impact__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .impact__grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* Partners Section */

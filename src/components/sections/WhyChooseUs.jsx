@@ -5,22 +5,22 @@ const WhyChooseUs = () => {
         {
             title: "Technological Advancements",
             description: "We focus on cutting-edge R&D to deliver breakthrough solutions in aquaculture, agriculture, and animal care.",
-            icon: "🔬"
+            icon: "/images/icons/microscope.a91a3ebb9b8bbfcf7bad.gif"
         },
         {
             title: "Global Affiliations",
             description: "We collaborate with top specialists in construction, aquaculture, and poultry to ensure the best solutions.",
-            icon: "🌐"
+            icon: "/images/icons/global.008df1c1c2a70748fdbb.gif"
         },
         {
             title: "Melding Technology",
             description: "Integrating advanced technology with responsibly trained staff to offer top-quality technical support.",
-            icon: "💻"
+            icon: "/images/icons/computer.a1b3495ddc2982231ce3.gif"
         },
         {
             title: "Technical Support",
             description: "Comprehensive technical service support is a key component of our solutions bouquet, ensuring success.",
-            icon: "🎧"
+            icon: "/images/icons/online-support.d9fe62ac06fdb19490d7.gif"
         }
     ];
 
@@ -41,7 +41,7 @@ const WhyChooseUs = () => {
                     <div className="why-choose__features">
                         {reasons.map((reason, index) => (
                             <div key={index} className="why-choose__card">
-                                <div className="why-choose__card-icon">{reason.icon}</div>
+                                <div className="why-choose__card-icon"><img src={reason.icon} alt={reason.title} className="why-choose__icon-img" /></div>
                                 <div className="why-choose__card-content">
                                     <h3 className="why-choose__card-title">{reason.title}</h3>
                                     <p className="why-choose__card-description">{reason.description}</p>

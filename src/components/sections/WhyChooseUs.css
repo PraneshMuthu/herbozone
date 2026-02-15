@@ -37,9 +37,16 @@
 }
 
 .why-choose__card-icon {
-    font-size: 2.5rem;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1rem;
     display: block;
+    width: 48px;
+    height: 48px;
+}
+
+.why-choose__card-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 .why-choose__card-title {

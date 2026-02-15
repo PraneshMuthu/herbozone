@@ -19,13 +19,15 @@ const WhatWeDo = () => {
                         <div
                             key={service.id}
                             className="whatwedo__card"
-                            style={{ animationDelay: `${index * 0.1}s` }}
+                            style={{
+                                backgroundImage: `url(${service.image})`,
+                                animationDelay: `${index * 0.1}s`
+                            }}
                         >
-                            <div className="whatwedo__icon">
-                                <img src={service.icon} alt={service.title} />
+                            <div className="whatwedo__card-overlay">
+                                <h3 className="whatwedo__title">{service.title}</h3>
+                                <p className="whatwedo__description">{service.description}</p>
                             </div>
-                            <h3 className="whatwedo__title">{service.title}</h3>
-                            <p className="whatwedo__description">{service.description}</p>
                         </div>
                     ))}
                 </div>

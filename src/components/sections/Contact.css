@@ -1,51 +1,83 @@
-.contact__grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 4rem;
-    margin-top: 3rem;
+.contact__wrapper {
+    max-width: 700px;
+    margin: 0 auto;
 }
 
 .contact__form {
     display: flex;
     flex-direction: column;
-    gap: 1.5rem;
+    gap: 1.25rem;
+}
+
+.contact__form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+}
+
+.form-label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.02em;
 }
 
 .form-control {
     width: 100%;
-    padding: 1rem;
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.875rem 1rem;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: var(--radius-md);
-    color: var(--text-white);
+    color: white;
     font-size: 1rem;
-    transition: var(--transition);
+    font-family: inherit;
+    transition: all var(--transition-normal);
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.3);
 }
 
 .form-control:focus {
     outline: none;
     border-color: var(--primary-green);
     background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.15);
 }
 
-.contact__info {
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
+textarea.form-control {
+    resize: vertical;
+    min-height: 120px;
 }
 
-.contact__item h3 {
-    color: var(--primary-green);
-    margin-bottom: 0.5rem;
+.contact__alert {
+    padding: 0.875rem 1rem;
+    border-radius: var(--radius-md);
+    font-size: 0.9rem;
+    font-weight: 500;
 }
 
-.contact__item p {
-    color: var(--text-secondary);
+.contact__alert--success {
+    background: rgba(46, 125, 50, 0.15);
+    color: #66bb6a;
+    border: 1px solid rgba(46, 125, 50, 0.3);
 }
 
-@media (max-width: 768px) {
-    .contact__grid {
+.contact__alert--error {
+    background: rgba(239, 68, 68, 0.15);
+    color: #ef5350;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+    .contact__form-row {
         grid-template-columns: 1fr;
-        gap: 2rem;
     }
 }

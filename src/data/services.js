@@ -25,13 +25,11 @@ export const services = [
 export const navLinks = [
     { id: 'home', label: 'Home', href: '#home' },
     { id: 'about', label: 'About', href: '#about' },
-    { id: 'services', label: 'Services', href: '#services' },
-    { id: 'products', label: 'Products', href: '#products', hasDropdown: true },
-    { id: 'herbozone-lab', label: 'R&D', href: '#herbozone-lab' },
-    { id: 'mission-gblue', label: 'Campaign', href: '#mission-gblue' },
-    { id: 'why-choose-us', label: 'Why Us', href: '#why-choose-us' },
+    { id: 'products', label: 'Products', href: '#products' },
+    { id: 'impact', label: 'Impact', href: '#impact' },
+    { id: 'partners', label: 'Partners', href: '#partners' },
     { id: 'team', label: 'Team', href: '#team' },
-    { id: 'contact', label: 'Contact Us', href: '#contact' }
+    { id: 'contact', label: 'Contact', href: '#contact' }
 ];
 
 // Company info
@@ -46,5 +44,5 @@ export const companyInfo = {
         instagram: "",
         linkedin: ""
     },
-    copyright: "© 2024 HerboZone. All rights reserved."
+    copyright: `© ${new Date().getFullYear()} HerboZone. All rights reserved.`
 };
