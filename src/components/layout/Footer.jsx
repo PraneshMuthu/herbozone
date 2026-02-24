@@ -28,7 +28,7 @@ const Footer = () => {
                                         <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
                                     </svg>
                                 </span>
-                                <span>No.1/148, Sivashakthi Complex,<br />Mangalam Road,<br />Tiruppur - 641 687</span>
+                                <span>No.2/130, Velliyampalayam<br />Avinashi, Tamilnadu - 641654</span>
                             </li>
                             <li>
                                 <span className="footer__icon footer__icon--blue">
@@ -52,7 +52,7 @@ const Footer = () => {
                     {/* Google Map */}
                     <div className="footer__map">
                         <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d33069.68910133793!2d77.29534871855532!3d11.094777026097997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba90715e04a38ff%3A0x17384b1321cae093!2sHerbozone!5e0!3m2!1sen!2sin!4v1771144242716!5m2!1sen!2sin"
+                            src="https://www.google.com/maps?q=No.2/130,+Velliyampalayam,+Avinashi,+Tamilnadu+641654&output=embed"
                             width="100%"
                             height="100%"
                             style={{ border: 0, borderRadius: '8px' }}

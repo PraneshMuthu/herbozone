@@ -2,7 +2,7 @@
     display: grid;
     grid-template-columns: 1fr 1.5fr;
     gap: 4rem;
-    align-items: flex-start;
+    align-items: center;
 }
 
 .why-choose__title {

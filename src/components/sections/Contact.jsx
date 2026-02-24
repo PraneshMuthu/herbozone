@@ -7,9 +7,9 @@ import './Contact.css';
 // 2. Add an email service (Gmail, Outlook, etc.)
 // 3. Create an email template with variables: {{from_name}}, {{from_email}}, {{subject}}, {{message}}
 // 4. Paste your IDs below
-const EMAILJS_SERVICE_ID = 'YOUR_SERVICE_ID';
-const EMAILJS_TEMPLATE_ID = 'YOUR_TEMPLATE_ID';
-const EMAILJS_PUBLIC_KEY = 'YOUR_PUBLIC_KEY';
+const EMAILJS_SERVICE_ID = 'service_39yp6gu';
+const EMAILJS_TEMPLATE_ID = 'template_xus1nl7';
+const EMAILJS_PUBLIC_KEY = '58pm-c6VuzxnhSzKh';
 
 const Contact = () => {
     const formRef = useRef();

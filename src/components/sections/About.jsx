@@ -11,14 +11,13 @@ const About = () => {
                         </h2>
                         <h3 className="about__subtitle">Change through Alternative Approaches</h3>
                         <p className="about__description">
-                            HerboZone was founded on a simple yet powerful premise: <strong>Change</strong>.
-                            We believe in shifting the paradigm from conventional chemical-heavy practices to
-                            sustainable, bio-based alternatives.
+                            HerbOzone began in 2010 in Tiruppur, Tamil Nadu, with a clear aim: to replace chemical-intensive processes with cleaner, plant-based alternatives.
+                            What started as a focused effort in sustainable dyeing quickly proved that better outcomes and business scale can grow together.
                         </p>
                         <p className="about__description">
-                            Our strength lies in <strong>Diversification</strong>, justified by our robust
-                            Research & Development capabilities. We bridge the gap between morale and science,
-                            creating a harmonious ecosystem that serves the industry without compromising the planet.
+                            Over time, we strengthened our R&D and expanded into bio-based solutions for agriculture—supporting soil revival and helping reduce dependence on harsh inputs.
+                            From there, our work extended into civil additives designed to improve performance while lowering cement and water usage.
+                            Today, our science also supports animal care and aquaculture through our BlueZone initiatives, shaping HerbOzone into an integrated platform for regenerative growth, resource efficiency, and ecosystem responsibility.
                         </p>
 
                         <div className="about__features">

@@ -191,7 +191,7 @@ export const products = {
 };
 
 export const productCategories = [
-    { id: 'aquacultureCare', label: 'Aquaculture Products', icon: '🐟' },
     { id: 'agriculturalFootprint', label: 'Agriculture Products', icon: '🌾' },
+    { id: 'aquacultureCare', label: 'Aquaculture Products', icon: '🐟' },
     { id: 'animalCare', label: 'Animal Care', icon: '🐾' }
 ];

@@ -51,6 +51,117 @@
 }
 
 /* Resources Section */
+.resources__sections {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.resources__section {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.resources__section[open] {
+    box-shadow: var(--shadow-sm);
+}
+
+.resources__section-title {
+    font-size: 1.25rem;
+    margin: 0;
+    color: var(--text-primary);
+    cursor: pointer;
+    list-style: none;
+    background: var(--bg-white);
+    padding: 1rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.resources__section-title::-webkit-details-marker {
+    display: none;
+}
+
+.resources__section-title::after {
+    content: '▾';
+    font-size: 1rem;
+    color: var(--text-muted);
+    display: inline-block;
+    transition: transform var(--transition-fast);
+}
+
+.resources__section[open] > .resources__section-title::after {
+    transform: rotate(180deg);
+}
+
+.resources__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.25rem;
+    padding: 1.25rem;
+    background: var(--bg-light);
+}
+
+.resources__card {
+    display: grid;
+    grid-template-columns: 64px 1fr auto;
+    align-items: center;
+    gap: 1rem;
+    background: var(--bg-white);
+    padding: 1rem 1.25rem;
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    color: var(--text-primary);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.2s ease, border-left 0.2s ease;
+}
+
+.resources__card:hover {
+    transform: translateY(-3px);
+    border-left: 4px solid var(--primary-green);
+}
+
+.resources__thumb {
+    width: 64px;
+    height: 64px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--bg-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.resources__thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.resources__meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    min-width: 0;
+}
+
+.resources__meta .resources__title {
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.resources__card .resources__title {
+    color: var(--text-primary);
+}
+
+.resources__card .resources__type {
+    color: var(--text-secondary);
+}
+
 .resources__list {
     display: flex;
     flex-direction: column;
@@ -79,7 +190,7 @@
 
 .resources__type {
     font-size: 0.9rem;
-    color: var(--text-light);
+    color: var(--text-secondary);
     background: var(--bg-light);
     padding: 0.25rem 0.5rem;
     border-radius: 4px;

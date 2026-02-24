@@ -36,8 +36,8 @@ export const navLinks = [
 export const companyInfo = {
     name: "HerboZone",
     tagline: "Recreating Nature",
-    address: "No.1/148, Sivashakthi Complex, Mangalam Road, Tiruppur - 641 687",
-    email: "herbozone@gmail.com",
+    address: "No.2/130, Velliyampalayam, Avinashi, Tamilnadu - 641654",
+    email: "info@herbozone.com",
     phone: "+91 97877 18835",
     social: {
         facebook: "",

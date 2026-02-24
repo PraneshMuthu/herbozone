@@ -109,7 +109,7 @@ const ProductModal = ({ product, onClose }) => {
 };
 
 const Products = () => {
-    const [activeCategory, setActiveCategory] = useState('aquacultureCare');
+    const [activeCategory, setActiveCategory] = useState('agriculturalFootprint');
     const [selectedProduct, setSelectedProduct] = useState(null);
 
     return (

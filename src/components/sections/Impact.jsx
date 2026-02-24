@@ -25,7 +25,7 @@ const AnimatedCounter = ({ target, suffix = '', duration = 2000, startAnimation 
 const metrics = [
     {
         label: 'Increase in Crop Yield',
-        value: 40,
+        value: 14,
         suffix: '%',
         icon: (
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
@@ -35,7 +35,7 @@ const metrics = [
     },
     {
         label: 'Decrease in Chemical Load',
-        value: 60,
+        value: 73,
         suffix: '%',
         icon: (
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
@@ -45,7 +45,7 @@ const metrics = [
     },
     {
         label: 'Decrease in Cement Addition',
-        value: 25,
+        value: 10,
         suffix: '%',
         icon: (
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
@@ -55,7 +55,7 @@ const metrics = [
     },
     {
         label: 'Emission Reduction',
-        value: 35,
+        value: 25,
         suffix: '%',
         icon: (
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">

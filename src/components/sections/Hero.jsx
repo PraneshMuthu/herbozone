@@ -4,21 +4,21 @@ import './Hero.css';
 const slides = [
     {
         id: 1,
+        title: 'Agriculture',
+        subtitle: 'Revolutionizing sectors through sustainable practices in',
+        image: '/images/hero/agri.16842b3cb2475e3a0241.jpg'
+    },
+    {
+        id: 2,
         title: 'Aquaculture',
         subtitle: 'Revolutionizing sectors through sustainable practices in',
         image: '/images/hero/aqua.7504599534c8ad173e3b.jpg'
     },
     {
-        id: 2,
+        id: 3,
         title: 'Animal Care',
         subtitle: 'Revolutionizing sectors through sustainable practices in',
         image: '/images/hero/farm.23263f5a71c995181bc0.jpg'
-    },
-    {
-        id: 3,
-        title: 'Agriculture',
-        subtitle: 'Revolutionizing sectors through sustainable practices in',
-        image: '/images/hero/agri.16842b3cb2475e3a0241.jpg'
     }
 ];
 
